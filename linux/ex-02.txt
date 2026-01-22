@@ -1,0 +1,19 @@
+CODE:
+#!/bin/bash
+
+read -p "enter your name " name
+read -p "enter your age " age
+
+if [ $age -ge 18 ]; then
+        echo "You are eligible to vote!"
+        if [ $age -gt 65 ]; then
+                echo "You are a senior citizen!"
+        fi
+elif [ $age -lt 18 ]; then
+        echo "You are not elgble to vote yet.Wait $((18 - age)) more years"
+fi
+
+
+2.Tested with all the sample tests you provided
+3. challeges i faced were around the usage of fi as i have never encountered it in any oter language i have worked with
+and also with -gt -lt tags as i am used to using arthematic operators.

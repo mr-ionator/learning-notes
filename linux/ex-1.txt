@@ -1,0 +1,14 @@
+The code is:
+#!/bin/bash
+
+
+echo "Welcome to the user info script"
+read -p "what is your name?" name
+read -p "How old are you?" age
+echo "Hello $name ! you are $age years old."
+year=$(date +%Y)
+echo "you were born in approximately $((year - age))"
+ 
+1: yes i did test it with the input siddharth for name and 22 for year
+2: the read part was a little tricky at first i was using echo instead of read
+3: for birth year i just subtracted current year from age 
